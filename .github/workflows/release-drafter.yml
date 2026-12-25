@@ -36,12 +36,12 @@ jobs:
           fi
 
       - if: steps.first.outputs.root == ''
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter.yml
 
       - if: steps.first.outputs.root != ''
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           config-name: release-drafter.yml
           version: 0.1.0
